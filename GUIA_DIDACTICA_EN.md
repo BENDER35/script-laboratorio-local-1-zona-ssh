@@ -1,0 +1,63 @@
+# Didactic guide: script laboratorio local 1, zona SSH
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+## Goal
+
+Learn how to use `scripts/sync-mirrors.sh` step by step, understand each option and verify the result.
+
+## Before you start
+
+Conexión y Catálogo de Vulnerabilidades. Herramienta didáctica para practicar SSH en red local con equipos propios o autorizados, con menú de perfiles y catálogo educativo de vulnerabilidades.
+
+## Step 1. Prepare the environment
+
+```bash
+git clone https://github.com/BENDER35/script-laboratorio-local-1-zona-ssh.git
+cd script-laboratorio-local-1-zona-ssh
+chmod +x scripts/sync-mirrors.sh
+```
+
+## Step 2. Test safely
+
+Run the help or dry-run mode first (if available) and read the output:
+
+```bash
+./scripts/sync-mirrors.sh --help
+```
+
+## Step 3. Run a real case
+
+```bash
+chmod +x ssh_connect.sh
+./ssh_connect.sh
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+```
+
+## Step 4. Verify
+
+- Check the generated files and terminal output.
+- Run `git status` to confirm no unexpected changes.
+- If something fails, rerun with `--help` and review the requirements.
+
+## Exercises
+
+1. Run the script with each main option and note the differences.
+2. Change one parameter and explain how the result changes.
+3. Restore the initial state with `git checkout -- .`.
+
+## Troubleshooting
+
+| Symptom | Action |
+|---|---|
+| `Permission denied` | `chmod +x scripts/sync-mirrors.sh` |
+| Missing Python module | `python3 -m pip install <module>` |
+| Mirror not syncing | Check `GITLAB_TOKEN` / `GH_TOKEN` secrets |
+
+## Glossary
+
+- **script**: file with instructions to automate a task.
+- **mirror**: identical copy of the repository on another platform.
+- **dry-run**: simulation that changes nothing.
+
+For more context: Conexión y Catálogo de Vulnerabilidades. Herramienta didáctica para practicar SSH en red local con equipos propios o autorizados, con menú de perfiles y catálogo educativo de vulnerabilidades..
