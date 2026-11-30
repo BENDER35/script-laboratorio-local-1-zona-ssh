@@ -268,3 +268,9 @@ No debe usarse para explotar, escanear sin permiso, o acceder a sistemas ajenos.
 - Probar Fail2Ban en Linux.
 - Revisar logs: `journalctl -u ssh` o Event Viewer/OpenSSH logs.
 - Comparar versiones de OpenSSH y leer release notes cuando aparezca una CVE nueva.
+
+## Apéndice: Windows
+
+1. Instala WSL2 con `wsl --install` y trabaja desde la distro Ubuntu.
+2. Para sincronizar espejos desde PowerShell, define `GITLAB_TOKEN` o `GH_TOKEN` y ejecuta el `.ps1` correspondiente en `scripts/`.
+3. Comprueba el resultado con `git status` y con `git ls-remote` en ambas plataformas.
