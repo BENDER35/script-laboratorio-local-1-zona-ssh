@@ -1,4 +1,9 @@
-# script laboratorio local 1, zona SSH
+# Mirror Status
+- GitHub: https://github.com/BENDER35/sc_lab_ssh_loc
+- GitLab: https://gitlab.com/BENDER_5000/sc_lab_ssh_loc
+
+This project is mirrored between GitHub and GitLab for backup and accessibility.
+
 
 Conexión y Catálogo de Vulnerabilidades. Herramienta didáctica para practicar SSH en **red local** con equipos propios o autorizados, con menú de perfiles y catálogo educativo de vulnerabilidades.
 
