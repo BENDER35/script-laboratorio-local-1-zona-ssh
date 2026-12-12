@@ -103,3 +103,20 @@ $env:GH_TOKEN = "tu-token-de-github"
 ```
 
 Los repositorios de destino ya vienen configurados en `mirror.json`; también puedes indicarlos con `--repo=owner/name.git`.
+
+<!-- PLATAFORMAS:INICIO -->
+## Plataformas: Windows · Android (APK) · Termux y espejo GitHub <-> GitLab
+
+| Plataforma | Versión en este repo | Uso |
+|---|---|---|
+| Linux | Programa principal del repo (`ssh_connect.sh`) | Ejecuta el programa como indica el README principal |
+| Windows | `windows/script-laboratorio-local-1-zona-ssh.cmd` / `windows/script-laboratorio-local-1-zona-ssh.ps1`, o el lanzador de raíz: `ssh_connect.ps1` | `powershell -ExecutionPolicy Bypass -File windows\script-laboratorio-local-1-zona-ssh.ps1 --list` · `windows\script-laboratorio-local-1-zona-ssh.cmd` |
+| Android (APK) | `android/script-laboratorio-local-1-zona-ssh.apk` (WebView + puente a Termux) | Instala el APK y pulsa «Ejecutar en Termux» (requiere Termux de F-Droid) |
+| Termux | `termux/script-laboratorio-local-1-zona-ssh.sh` | `bash termux/script-laboratorio-local-1-zona-ssh.sh --install` · `bash termux/script-laboratorio-local-1-zona-ssh.sh --list` · `bash termux/script-laboratorio-local-1-zona-ssh.sh --run 1` |
+
+- **Espejo bidireccional automático:** GitHub: https://github.com/BENDER35/script-laboratorio-local-1-zona-ssh · GitLab: https://gitlab.com/BENDER_5000/script-laboratorio-local-1-zona-ssh
+- GitLab → GitHub: *push mirror* nativo de GitLab (Settings → Repository → Mirroring) + respaldo `mirror-pull-gitlab.yml`.
+- GitHub → GitLab: workflow `mirror-to-gitlab.yml` + `scripts/mirror.sh --to gitlab` (sin `--force`; si diverge, avisa).
+- Verificar sin escribir: `bash scripts/mirror.sh --to gitlab --verify` y `bash scripts/mirror.sh --to github --verify`.
+- Detalle completo y comandos de compilación: [`PLATAFORMAS.md`](PLATAFORMAS.md).
+<!-- PLATAFORMAS:FIN -->
